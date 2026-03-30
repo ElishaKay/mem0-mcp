@@ -48,6 +48,10 @@ There are three ways to use the Mem0 MCP Server:
 2. **Docker** - Containerized deployment that creates an `/mcp` HTTP endpoint
 3. **Smithery** - Remote hosted service for managed deployments
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/mem0ai-mem0-mcp).
+
 ## Quick Start
 
 ### Installation
